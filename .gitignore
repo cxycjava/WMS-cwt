@@ -54,3 +54,9 @@ output.log
 *.log
 *.log.*
 logs/
+
+# Database
+data/
+*.db
+*.sqlite
+*.sqlite3
